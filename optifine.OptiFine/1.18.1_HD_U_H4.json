@@ -1,0 +1,36 @@
+{
+    "formatVersion": 1,
+    "name": "OptiFine",
+    "+libraries": [
+        {
+          "downloads": {
+            "artifact": {
+              "sha1": "",
+              "size": 20042090,
+              "url": "https://files.multimc.org/maven/net/minecraft/launchwrapper/of-2.3/launchwrapper-of-2.3.jar"
+            }
+          },
+          "name": "net.minecraft:launchwrapper:of-2.3"
+        },
+        {
+          "downloads": {
+            "artifact": {
+              "sha1": "",
+              "size": 20042090,
+              "url": "https://bmclapi2.bangbang93.com/optifine/1.18.1/HD_U/H4"
+            }
+          },
+          "name": "optifine:OptiFine:1.18.1_HD_U_H4"
+        }
+    ],
+    "+tweakers": [ "optifine.OptiFineTweaker" ],
+    "mainClass": "net.minecraft.launchwrapper.Launch",
+    "requires": [
+        {
+            "uid": "net.minecraft",
+            "equals": "1.18.1"
+        }
+    ],
+    "uid": "optifine.OptiFine",
+    "version": "1.18.1_HD_U_H4"
+}
