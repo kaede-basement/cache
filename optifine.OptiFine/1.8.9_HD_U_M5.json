@@ -1,0 +1,29 @@
+{
+    "formatVersion": 1,
+    "+libraries": [
+        {
+            "name": "net.minecraft:launchwrapper:1.12"
+        },
+        {
+            "downloads": {
+                "artifact": {
+                    "sha1": "",
+                    "size": 20042090,
+                    "url": "https://bmclapi2.bangbang93.com/optifine/1.8.9/HD_U/M5"
+                }
+            },
+            "name": "optifine:OptiFine:1.8.9_HD_U_M5"
+        }
+    ],
+    "+tweakers": [ "optifine.OptiFineTweaker" ],
+    "fileId": "optifine.OptiFine",
+    "mainClass": "net.minecraft.launchwrapper.Launch",
+    "requires": [
+        {
+            "uid": "net.minecraft",
+            "equals": "1.8.9"
+        }
+    ],
+    "name": "OptiFine",
+    "version": "1.8.9_HD_U_M5"
+}
